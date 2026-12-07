@@ -72,10 +72,8 @@ Built by AI experts, AssemblyAI's Speech AI models include accurate speech-to-te
 
 Everything profiled for AssemblyAI is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/assemblyai/](https://apis.io/providers/assemblyai/)** — or go straight to one of the APIs or properties below.
 
-### APIs (3)
+### APIs (1)
 
-- [AssemblyAI LeMUR API](https://apis.io/apis/assemblyai/assemblyai-lemur-api/) — LeMUR related operations
-- [AssemblyAI Streaming API](https://apis.io/apis/assemblyai/assemblyai-streaming-api/) — Streaming Speech-to-Text
 - [AssemblyAI Transcript API](https://apis.io/apis/assemblyai/assemblyai-transcript-api/) — Transcript related operations
 
 ### Published properties
@@ -94,12 +92,6 @@ Individual events and webhooks the provider emits.
 
 - [/v3/ws](https://apis.io/channels/assemblyai/v3-ws/)
 
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/assemblyai/](https://apis.io/graphqls/assemblyai/assemblyai-graphql/)
-
 #### Agent skills (1)
 
 Agent skills built on the API.
@@ -110,7 +102,24 @@ Agent skills built on the API.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Assemblyai Agentic Access](https://apis.io/agentic-access/assemblyai/assemblyai-agentic-access/)
+- [AssemblyAI Agentic Access](https://apis.io/agentic-access/assemblyai/assemblyai-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [ParagraphsResponse](https://apis.io/schemas/assemblyai/assemblyai-paragraphs-response/)
+- [SentencesResponse](https://apis.io/schemas/assemblyai/assemblyai-sentences-response/)
+- [Transcript](https://apis.io/schemas/assemblyai/assemblyai-transcript/)
+- [TranscriptList](https://apis.io/schemas/assemblyai/assemblyai-transcript-list/)
+- [TranscriptParams](https://apis.io/schemas/assemblyai/assemblyai-transcript-params/)
+- [WordSearchResponse](https://apis.io/schemas/assemblyai/assemblyai-word-search-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Assemblyai Context](https://apis.io/jsonld/assemblyai/assemblyai-context/)
 
 #### Collections (3)
 
@@ -120,36 +129,38 @@ Postman and Open Collection request collections.
 - [AssemblyAI LeMUR Streaming API](https://apis.io/collections/assemblyai/open-assemblyai-streaming-api/)
 - [AssemblyAI LeMUR Transcript API](https://apis.io/collections/assemblyai/open-assemblyai-transcript-api/)
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [AssemblyAI — asyncapi rules](https://apis.io/rules/assemblyai/assemblyai-asyncapi-spectral-rules/)
+- [AssemblyAI API Rules](https://apis.io/rules/assemblyai/assemblyai-rules/)
 
-#### Security (2)
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Assemblyai Domain Security](https://apis.io/security/assemblyai/assemblyai-domain-security/)
-- [Assemblyai Trust Center](https://apis.io/security/assemblyai/assemblyai-trust-center/)
+- [AssemblyAI Authentication](https://apis.io/security/assemblyai/assemblyai-authentication/)
+- [AssemblyAI Domain Security](https://apis.io/security/assemblyai/assemblyai-domain-security/)
+- [AssemblyAI Trust Center](https://apis.io/security/assemblyai/assemblyai-trust-center/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Assemblyai Plans Pricing](https://apis.io/plans/assemblyai/assemblyai-plans-pricing/)
+- [AssemblyAI Plans Pricing](https://apis.io/plans/assemblyai/assemblyai-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Assemblyai Rate Limits](https://apis.io/rate-limits/assemblyai/assemblyai-rate-limits/)
+- [AssemblyAI Rate Limits](https://apis.io/rate-limits/assemblyai/assemblyai-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Assemblyai Finops](https://apis.io/finops/assemblyai/assemblyai-finops/)
+- [AssemblyAI Finops](https://apis.io/finops/assemblyai/assemblyai-finops/)
 
 ## Where to find this API
 
@@ -157,8 +168,16 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.assemblyai.com/)
 - [Documentation](https://www.assemblyai.com/docs/)
+- [Getting started](https://www.assemblyai.com/docs/getting-started/models)
+- [API reference](https://www.assemblyai.com/llms.txt)
 - [Pricing](https://www.assemblyai.com/pricing)
+- [Support](https://support.assemblyai.com/)
+- [Changelog](https://www.assemblyai.com/changelog)
 - [Blog](https://www.assemblyai.com/blog)
+- [Security](https://www.assemblyai.com/security)
+- [Compliance](https://www.assemblyai.com/security)
+- [Terms of service](https://www.assemblyai.com/legal/terms-of-service)
+- [Privacy policy](https://www.assemblyai.com/legal/privacy-policy)
 - [GitHub](https://github.com/AssemblyAI)
 - [Status](https://status.assemblyai.com/)
 
