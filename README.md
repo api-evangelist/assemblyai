@@ -84,7 +84,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Event-driven and webhook contracts.
 
-- [AssemblyAI Universal Streaming Speech-to-Text API](https://apis.io/asyncapis/assemblyai/assemblyai-asyncapi/)
+- [AssemblyAI Streaming Speech-to-Text API](https://apis.io/asyncapis/assemblyai/assemblyai-asyncapi/)
 
 #### Event channels (1)
 
@@ -183,18 +183,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 44.9** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 47.3** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 55.4 |
+| Discoverability | 73.2 |
+| Contract quality | 61.6 |
 | Contract governance | 11.4 |
-| Operational transparency | 26.3 |
+| Operational transparency | 26.2 |
 | Developer ergonomics | 46.9 |
-| Access clarity | 56.6 |
+| Access clarity | 61.7 |
 
-**Agent readiness 29.5** — agent-ready
+**Agent readiness 41.4** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -204,10 +204,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
-| OpenAPI Examples | partial |
-| Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | yes |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | verified |
+| Event Surface Described | verified |
 | Agent Skills | unknown |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -219,8 +219,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 15.5** — AI & Biometrics
+**Regulatory alignment 10.0** — AI & Biometrics
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/assemblyai/](https://apis.io/providers/assemblyai/).
 
